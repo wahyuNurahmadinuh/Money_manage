@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "645462003876",
+    "project_id": "wagyua5-moneymanage",
+    "storage_bucket": "wagyua5-moneymanage.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:645462003876:android:1550b6d515a4c2f0d59631",
+        "android_client_info": {
+          "package_name": "com.example.money_manage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWYMVmuh97UnkG_SqPEpHXWETw5BA2pJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

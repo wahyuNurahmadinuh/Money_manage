@@ -1,0 +1,38 @@
+name: expense_tracker
+description: A personal expense tracker application with customizable categories and analytics.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.1 <4.0.0'
+
+dependencies:
+  flutter_launcher_icons:
+  animated_splash_screen:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.1
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  intl: ^0.19.0
+  fl_chart: ^0.65.0
+  shared_preferences: ^2.2.2
+  firebase_core:
+  cloud_firestore:
+  connectivity_plus:
+  page_transition: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter_icons:
+  android: true
+  image_path: "assets/diamond.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/diamond.png
